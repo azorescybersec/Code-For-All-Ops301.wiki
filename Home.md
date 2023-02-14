@@ -1,1 +1,3 @@
-Welcome to the Code-For-All-Ops301 wiki!
+# Sample Home Page
+
+General Information About the Code For All Ops 301!
